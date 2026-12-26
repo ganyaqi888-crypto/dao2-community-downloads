@@ -1,29 +1,28 @@
-# 刀剑2社区 · 安卓离线体验
+# 刀剑2手机社区
 
-**这是离线演示版。** 适合提前体验界面和操作流程，无需填写社区账号、密码或支付任何费用。
+[打开手机社区](https://douliyeyu.cloud/mobile/)　·　[官网下载页](https://douliyeyu.cloud/official-assets/phone.html)　·　[直接下载安卓 1.0.0](https://douliyeyu.cloud/official-assets/Daojian2-Community-1.0.0.apk)
 
-## 不用 GitHub 的下载方式
+苹果和安卓手机都能在浏览器里使用。打开后用电脑端的社区账号登录，选好自己的区服，即可复制文案、提交推广截图、查看审核进度。维护中的区服暂停提交。
 
-[打开社区官网下载页](https://douliyeyu.cloud/official-assets/phone-preview.html) · [直接下载安卓 APK](https://douliyeyu.cloud/official-assets/Daojian2-Community-0.1.0-preview.apk)
+## 扫码打开官网
 
-![手机扫描打开官网下载页](./phone-preview-qr.png)
+![扫描后可以选择登录网页版或下载安卓安装包](./phone-qr.png)
 
-手机完全断网时，请已经下载的朋友通过蓝牙、附近分享或数据线传安装包。官网下载与下方 GitHub APK 是同一个文件。
+## 选择适合你的方式
 
-## GitHub 备用下载
+- **苹果手机**　在 Safari 打开网页版，点「分享」，再选「添加到主屏幕」。
+- **安卓手机**　安卓 8.0 及以上可下载安装应用，也可直接用浏览器。微信或 QQ 里无法下载时，从右上角菜单选择「在浏览器打开」。
+- **打不开 GitHub**　上面的官网入口直接提供应用，无须访问 GitHub。
+- **手机完全断网**　请朋友先下载 APK，再用蓝牙、附近分享或 USB 传输原文件。登录、交图和查结果时需要联网。
 
-[下载安卓体验 APK](https://github.com/ganyaqi888-crypto/dao2-community-downloads/releases/download/v0.1.0-preview.1/Daojian2-Community-0.1.0-preview.apk) · [查看版本和校验信息](https://github.com/ganyaqi888-crypto/dao2-community-downloads/releases/tag/v0.1.0-preview.1)
+## 安卓安装包
 
-## 可以体验什么
+[GitHub 备用下载](https://github.com/ganyaqi888-crypto/dao2-community-downloads/raw/refs/heads/main/Daojian2-Community-1.0.0.apk)　·　[核对校验值](./SHA256SUMS.txt)
 
-打开「刀剑2社区·体验」，选择区服，查看推广文案。用一张不含个人信息的测试图体验交图和审核，也可以模拟兑换月费认证码。重新载入会重置演示状态。
+版本 1.0.0，文件大小 29,142 字节。应用使用系统 WebView 加载社区官网，申请联网权限。请只安装可信来源的原文件，保留系统安全保护。不要上传密码、付款凭证或其他无关的私人资料。
 
-**图中的审核通过、已发放和认证有效期都是模拟结果。** 本版不会上传图片、登录正式账号、收款、改变游戏状态或发放奖励。
+本次开放手机登录和推广功能。手机付费认证尚未开通，请勿通过私人转账购买。
 
-## 安装信息
+## 关于旧的离线体验
 
-适用安卓 8 及以上，版本 0.1.0。安装包使用内部测试签名，未完成安卓真机兼容性验收。无需联网权限。如系统提示风险，请停止安装并核对来源。
-
-文件名为 `Daojian2-Community-0.1.0-preview.apk`，大小为 312,252 字节。
-
-SHA-256 校验值为 `3E12B587555253708EBC7641587448DBD5FB79C177C13C3AE55456DD11E626E3`。
+以前安装过「刀剑2社区·体验」的玩家，请打开新安装的「刀剑2社区」。两个应用可以同时保留。旧体验包中的操作不会提交到正式社区。
