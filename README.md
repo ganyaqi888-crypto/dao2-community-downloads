@@ -2,6 +2,16 @@
 
 **这是离线演示版。** 适合提前体验界面和操作流程，无需填写社区账号、密码或支付任何费用。
 
+## 不用 GitHub 的下载方式
+
+[打开社区官网下载页](https://douliyeyu.cloud/official-assets/phone-preview.html) · [直接下载安卓 APK](https://douliyeyu.cloud/official-assets/Daojian2-Community-0.1.0-preview.apk)
+
+![手机扫描打开官网下载页](./phone-preview-qr.png)
+
+手机完全断网时，请已经下载的朋友通过蓝牙、附近分享或数据线传安装包。官网下载与下方 GitHub APK 是同一个文件。
+
+## GitHub 备用下载
+
 [下载安卓体验 APK](https://github.com/ganyaqi888-crypto/dao2-community-downloads/releases/download/v0.1.0-preview.1/Daojian2-Community-0.1.0-preview.apk) · [查看版本和校验信息](https://github.com/ganyaqi888-crypto/dao2-community-downloads/releases/tag/v0.1.0-preview.1)
 
 ## 可以体验什么
